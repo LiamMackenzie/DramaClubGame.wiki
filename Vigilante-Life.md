@@ -4,4 +4,4 @@ Vigilante Life is the section of the game that involves the main characters figh
 After Andre and Amanda are introduced to the Drama Club and find out about Ribbon on the first day, their Vigilante Life begins.
 
 # Timeline
-## Call-to-Action 1: Perth City
+### Call-to-Action 1: Perth City
