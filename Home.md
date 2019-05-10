@@ -2,6 +2,7 @@ Welcome to the Drama Club Wiki!
 
 * [Design]
 * [Characters]
-* [Story]
+* [Main Story]
+* [Dungeons and Encounters]
 * [Gameplay](https://github.com/LiamMackenzie/DramaClubGame/wiki/Gameplay)
 * [Settings]
