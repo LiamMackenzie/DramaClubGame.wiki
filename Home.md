@@ -3,5 +3,5 @@ Welcome to the Drama Club Wiki!
 * [Design]
 * [Characters]
 * [Story]
-* [Gameplay]
+* [Gameplay](https://github.com/LiamMackenzie/DramaClubGame/wiki/Gameplay)
 * [Settings]
