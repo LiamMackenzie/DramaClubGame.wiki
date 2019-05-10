@@ -5,3 +5,5 @@ After Andre and Amanda are introduced to the Drama Club and find out about Ribbo
 
 # Timeline
 ### Call-to-Action 1: Perth City
+#### Element: Nature (+ Void). Boss: An egotistical sociopathic Nature guy. Typical first midboss.
+A group of Nature and Void themed enemies have set themselves up on the rooftops of Perth City and are causing havoc for the fun of it. A single-level dungeon with a few enemies and a few bits of loot - to operate as a kind of tutorial.
