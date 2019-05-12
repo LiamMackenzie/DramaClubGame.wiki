@@ -16,43 +16,43 @@ Multihits:
 * Some moves will have a multihit effect - the first hit will do full damage, but every hit from that point on do reduced damage (0.25 times damage). Attacks with three multihits allow for a potential 1.5* damage, and moves that involve more hits can do up to 3.25* damage.
 
 ## Andre
-### STR abilities
+#### STR abilities
 * Tri Flurry - Weak Rapier attack. 3 hits max. Regular priority, single target.
-### MAG abilities
+#### MAG abilities
 * Air Slash - Weak Wind attack. 1 hit. Regular priority, single target. 3 PP.
 * Strong Front - Weak Wind attack. 1 hit. Regular priority, all enemies. 8 PP.
-### Support abilities
+#### Support abilities
 * Tailwind - All Allies' SPD and SKL increased slightly for 3-6 turns. Regular priority. 6 PP.
-### Debuff abilities
+#### Debuff abilities
 
 
 ## Amanda
-### STR abilities
+#### STR abilities
 * Hero Rush - Weak Sword attack. 3 hits max. Regular priority, single target.
-### MAG abilities
+#### MAG abilities
 * Thunderbolt - Weak Electricity attack. 1 hit. Regular priority, single target. 3 PP.
-### Support abilities
+#### Support abilities
 * Shining Armour - Amanda's DEF increases (MAG) and she jumps in front of an ally, taking any hits directed at them for the turn. 8 PP.
-### Debuff abilities
+#### Debuff abilities
 
 
 ## Anil
-### STR abilities
+#### STR abilities
 * Axe Blitz - Weak Axe attack (STR). 3 hits max. Regular priority, single target.
 * Lion Strike - Strong Axe attack (STR*3). 1 hit. First priority: Anil starts focusing. If he is hit before
-### MAG abilities
+#### MAG abilities
 * Fireball - Weak Fire attack. 1 hit. Regular priority, single target. 3 PP.
-### Support abilities
+#### Support abilities
 * Steady Flame - Anil focuses himself, increasing his ATK and SKL moderately (MAG*1.5).
-### Debuff abilities
+#### Debuff abilities
 
-#
+
 ## Caroline
-### STR abilities
+#### STR abilities
 * Parasol Assault - Weak Umbrella attack. 3 hits max. Regular priority, single target.
-### MAG abilities
+#### MAG abilities
 * Water Pump - Weak Water attack. 1 hit. Regular priority, single target. 3 PP.
 * Drizzle - Weak Water attack. 1 hit. Regular priority, all enemies. 8 PP.
-### Support abilities
+#### Support abilities
 * Refreshment - Weak healing spell. Regular priority, single target. 5 PP.
-### Debuff abilities
+#### Debuff abilities
