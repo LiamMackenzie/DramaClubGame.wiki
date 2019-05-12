@@ -45,7 +45,7 @@ Multihits:
 * Steady Flame - Anil focuses himself, increasing his ATK and SKL moderately (MAG*1.5).
 ### Debuff abilities
 
-
+#
 ## Caroline
 ### STR abilities
 * Parasol Assault - Weak Umbrella attack. 3 hits max. Regular priority, single target.
