@@ -5,7 +5,7 @@ Turn order:
 * Base Speed * Action Priority
 * Base Speed: sits around 3-10
 * Action Priority: ranges, numbers randomly picked
-** Instant: 125
+* * Instant: 125
 ** High: 80-85
 ** Standard: 50-55
 ** Low: 20-25
