@@ -6,10 +6,10 @@ Turn order:
 * Base Speed: sits around 3-10
 * Action Priority: ranges, numbers randomly picked
   * Instant: 125
- * High: 80-85
- * Standard: 50-55
- * Low: 20-25
- * Last: 0
+  * High: 80-85
+  * Standard: 50-55
+  * Low: 20-25
+  * Last: 0
 
 Multihits:
 * Some moves will have a multihit effect - the first hit will do full damage, but every hit from that point on do reduced damage (0.25 times damage). Attacks with three multihits allow for a potential 1.5* damage, and moves that involve more hits can do up to 3.25* damage.
