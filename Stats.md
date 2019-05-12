@@ -34,7 +34,7 @@ Multihits:
 #### MAG abilities
 * Thunderbolt - Weak Electricity attack. 1 hit. Regular priority, single target. 3 PP.
 #### Support abilities
-* Shining Armour - Amanda's DEF increases (MAG) and she jumps in front of an ally, taking any hits directed at them for the turn. 8 PP.
+* Shining Armour - Amanda's DEF increases (MAG) and she jumps in front of an ally, taking any hits directed at them for the turn. Regular priority. 8 PP.
 #### Debuff abilities
 
 
