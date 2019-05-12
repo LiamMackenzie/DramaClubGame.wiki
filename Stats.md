@@ -1,12 +1,18 @@
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
 # Combat
-## Calculations
+## Calculations and Rules
 Turn order: 
 * Base Speed * Action Priority
-* Melee attacks - Standard priority
-* Defend - Instant/highest priority
-* Items - Slightly higher priority
-* Spells - Individual (But generally standard)
+* Base Speed: sits around 3-10
+* Action Priority: ranges, numbers randomly picked
+** Instant: 125
+** High: 80-85
+** Standard: 50-55
+** Low: 20-25
+** Last: 0
+
+Multihits:
+* Some moves will have a multihit effect - the first hit will do full damage, but every hit from that point on do reduced damage (0.25 times damage). Attacks with three multihits allow for a potential 1.5* damage, and moves that involve more hits can do up to 3.25* damage.
 
 ## Andre
 ### STR abilities
@@ -25,17 +31,18 @@ Turn order:
 ### MAG abilities
 * Thunderbolt - Weak Electricity attack. 1 hit. Regular priority, single target. 3 PP.
 ### Support abilities
-* 
+* Shining Armour - Amanda's DEF increases (MAG) and she jumps in front of an ally, taking any hits directed at them for the turn. 8 PP.
 ### Debuff abilities
 
 
 ## Anil
 ### STR abilities
-* Axe Blitz - Weak Axe attack. 3 hits max. Regular priority, single target.
+* Axe Blitz - Weak Axe attack (STR). 3 hits max. Regular priority, single target.
+* Lion Strike - Strong Axe attack (STR*3). 1 hit. First priority: Anil starts focusing. If he is hit before
 ### MAG abilities
 * Fireball - Weak Fire attack. 1 hit. Regular priority, single target. 3 PP.
 ### Support abilities
-
+* Steady Flame - Anil focuses himself, increasing his ATK and SKL moderately (MAG*1.5).
 ### Debuff abilities
 
 
