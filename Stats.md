@@ -3,10 +3,10 @@
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
 ## Calculations and Rules
 Damage:
-* _ represents a blank function - ie. depending on the modifier it could be add, subtract, multiply or divide
 * Physical attacks: HP lost = 5 + STR - DEF _Modifiers 
 * Magical attacks: HP lost = 5 + MAG - RES _Modifiers
 * Healing: HP gained = 15 + MAG _Modifiers
+* _ represents a blank function - ie. depending on the modifier it could be add, subtract, multiply or divide
 
 Turn order: 
 * Base Speed * Action Priority
