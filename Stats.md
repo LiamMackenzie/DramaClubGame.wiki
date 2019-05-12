@@ -1,6 +1,12 @@
+# Base Stats
+
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
+
+
 # Combat General
+
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
+
 ## Calculations and Rules
 Damage:
 * Physical attacks: HP lost = 5 + STR - DEF _Modifiers 
