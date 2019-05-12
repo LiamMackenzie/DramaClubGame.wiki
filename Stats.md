@@ -1,5 +1,6 @@
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
 # Combat
+![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
 ## Calculations and Rules
 Turn order: 
 * Base Speed * Action Priority
