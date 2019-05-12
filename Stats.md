@@ -1,5 +1,5 @@
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
-# Combat
+# Combat General
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
 ## Calculations and Rules
 Turn order: 
@@ -14,6 +14,8 @@ Turn order:
 
 Multihits:
 * Some moves will have a multihit effect - the first hit will do full damage, but every hit from that point on do reduced damage (0.25 times damage). Attacks with three multihits allow for a potential 1.5* damage, and moves that involve more hits can do up to 3.25* damage.
+
+# Character Skills
 
 ## Andre
 #### STR abilities
