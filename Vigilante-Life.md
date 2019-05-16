@@ -28,4 +28,4 @@ Progression:
 
 * Free roam from this point on - Individual dialogues for first-time interactions (first battle, first chest, first time a character is in critical health outside of combat)
 
-* Eventually get to 
+* Eventually get to the boss' rooftop. Short conversation leading into boss battle.
