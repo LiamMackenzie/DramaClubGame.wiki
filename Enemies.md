@@ -2,7 +2,7 @@
 This page contains data on all the enemies in the game, including their [Stats](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#combat-stats-summary), [Affinity](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#affinities) and skills.
 
 # Default Reference Grunt
-![](https://via.placeholder.com/100)
+![](https://via.placeholder.com/100)  
 This enemy doesn't actually exist, they're just a template. They are the perfectly average early-game grunt, and if we have to rebalance the game then consider all of your enemy's stats in reference to this guy's. It's kind of sad actually.
 ### Stats
 HP: 30
