@@ -1,7 +1,37 @@
 # Summary
 Combat is one of the three main mechanical components of the game. It involves pitting the player against enemies, with a maximum of four characters on both sides. Except in special cases, the player will always have Andre in the party, as well as 3 other main playable characters. Combat only occurs during [Vigilante Life](https://github.com/LiamMackenzie/DramaClubGame/wiki/Vigilante-Life). There are a set of Combat Stats that affect the way each character operates in combat - these stats can only be advanced through other means such as [Free Time] activities. The only form of stat progression that can be gained from combat is [Trust], which allows characters to perform certain feats in combat, as well as open up new [Dialogue] scenes between characters.
 
-# Base Combat Stats
+# Combat Stats Summary
+
+### HP (Hit Points)
+Hit Points are a character's life power. When it drops to 0, the character is out of the fight. HP can be regenerated with healing items or healing spells. A character with 0 hit points can be brought back into the fight with a spell **(either revive spells or any healing spell, TBD still)**. When combat is over, player characters are given the chance to take a breather, causing anyone who had dropped to 0 HP to be put back up to 1 HP.
+
+### MP (Magic Points)
+Magic Points are a representation of someone's reserve of magical energy. Using magical spells depletes MP. Spells that consume more MP than a character currently has cannot be cast.
+
+### ATK (Attack)
+Attack directly influences how much damage each character's physical attacks do. These attacks have no element (except for enemies, which may do elemental damage with their physical attacks), **UNLESS** the character has a spell that directly
+allows them to use ATK for an elemental attack.
+
+### DEF (Defence)
+Defence directly influences how much damage is taken from physical attacks. Defence is subtracted from attack power to calculate damage done.
+
+### MAG (Magic)
+Magic directly influences how much damage each character's magical attacks do. Magic also influences how powerful healing spells are.
+
+### RES (Resistance)
+Resistance is Defence but for magical attacks. That's it really!
+
+### SPD (Speed)
+Speed affects the turn order in combat, as well as a character's evasion rate. The faster a character is, the less likely they are to get hit, and the more likely they are to go earlier in combat.
+
+### SKL (Skill)
+Skill affects a character's accuracy and critical hit ratio. The higher your skill, the less likely you are to miss an attack, and the more likely you are to deal massive damage on a physical attack (or on a spell that is capable of scoring a critical hit).
+
+### LCK (Luck)
+Luck is an odd stat. The most prominent thing it influences is the rewards reaped from combat (ie. money). It also reduces the chance of being hit by a critical hit, and influences RNG in situations where it applies (ie. damage calculation and turn order determination) by raising the lowest possible number. Characters with low Luck will do damage that fluctuates between high and low, while characters with high Luck will more consistently do more damage - however, it should never influence damage or turn order more effectively than SPD, ATK and MAG should.
+
+# Player Character Base Stats
 
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
 
