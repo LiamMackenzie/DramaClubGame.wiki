@@ -21,9 +21,9 @@ LCK: 1
 Void (He doesn't exist 😢)
 
 ### Skills
-**Bash:** Weak (1* damage) Physical attack. Regular priority, single target.
-**Contemplate:** DFR contemplates their existence (or lack thereof). A turn is wasted.
-**Tantrum:** Weaker (0.6* damage) Physical attack. Regular priority, all enemies. 5 PP.
+**Bash:** Weak (1* damage) Physical attack. Regular priority, single target.  
+**Contemplate:** DFR contemplates their existence (or lack thereof). A turn is wasted.  
+**Tantrum:** Weaker (0.6* damage) Physical attack. Regular priority, all enemies. 5 PP.  
 **Spite:** Weak Void attack. Regular priority, single target. 3 PP.  
 
 
