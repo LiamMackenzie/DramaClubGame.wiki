@@ -12,8 +12,8 @@ Vigilante Life involves two main mechanical components: [Top-Down Overworld] and
 A group of Nature and Void themed enemies have set themselves up on the rooftops of Perth City and are causing havoc for the fun of it. A single-level dungeon with a few enemies and a few bits of loot - to operate as a kind of tutorial.
 
 Enemies:
-* Actual Grr Grr: A bipedal koala with leafy adornments. Uses her leafy claws and her... feminine wiles? To get the upper hand in combat.
-* Goblin: A little green guy, operating as a lower scout. Likes being relied on, and knives.
+* [Actual Grr Grr]
+* [Goblin]
 
 Rewards:
 
