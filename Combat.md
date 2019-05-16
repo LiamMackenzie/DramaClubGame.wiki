@@ -10,6 +10,7 @@ Combat is one of the three main mechanical components of the game. It involves p
 
 ## Typing Advantages and Disadvantages
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
+(Blue = neutral , green = advantage, red = disadvantage. Left column = attacking, right column = defending)
 
 ## Calculations and Rules
 Damage:
