@@ -1,3 +1,5 @@
+# Summary
+Combat is one of the three main mechanical components of the game. It involves pitting the player against enemies, with a maximum of four characters on both sides. Except in special cases, the player will always have Andre in the party, as well as 3 other main playable characters. Combat only occurs during [Vigilante Life]. The only form of stat progression that can be gained from combat is [Trust] - other stats must be advanced via other means such as [Free Time] activities.
 # Base Stats
 
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
