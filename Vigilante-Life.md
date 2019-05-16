@@ -3,6 +3,9 @@ Vigilante Life is the section of the game that involves the main characters figh
 
 After Andre and Amanda are introduced to the Drama Club and find out about Ribbon on the first day, their Vigilante Life begins.
 
+# Mechanics
+Vigilante Life involves two main mechanical components: [Top-Down Overworld] and [Combat]. [Dialogue] will also appear in Vigilante Life, but not as prominently as it does in [School Life]. In this variation of the overworld mechanics, the maps are more fleshed out for the purpose of exploration, and now feature enemies and puzzles.
+
 # Timeline
 ### Call-to-Action 1: Perth City
 #### Element: Nature (+ Void). Boss: An egotistical sociopathic Nature guy. Typical first midboss.
