@@ -38,7 +38,10 @@ Luck is an odd stat. The most prominent thing it influences is the rewards reape
 
 # Mechanics
 
-## Typing Advantages and Disadvantages
+## Affinities
+Every character has an affinity. Whenever they cast a spell, the spell does elemental damage according to the character's affinity. Each affinity has certain weaknesses and resistances. For player characters, physical attacks do not have an affinity, and as such are neutrally effective against all targets.
+
+### Advantages and Disadvantages
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
 (Blue = neutral , green = defender takes additional damage, red = defender takes reduced damage. Left column = attacking, right column = defending)  
 **(Calculations TBD)**
