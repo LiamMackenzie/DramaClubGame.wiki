@@ -1,5 +1,7 @@
 # Summary
-This page contains data on all the enemies in the game, including their [Stats](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#combat-stats-summary), [Affinity](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#affinities) and skills.
+This page contains data on all the enemies in the game, including their [Stats](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#combat-stats-summary), [Affinity](https://github.com/LiamMackenzie/DramaClubGame/wiki/Combat#affinities) and skills.  
+
+
 
 # Default Reference Grunt
 ![](https://via.placeholder.com/100)  
@@ -22,7 +24,9 @@ Void (He doesn't exist 😢)
 **Bash:** Weak (1* damage) Physical attack. Regular priority, single target.
 **Contemplate:** DFR contemplates their existence (or lack thereof). A turn is wasted.
 **Tantrum:** Weaker (0.6* damage) Physical attack. Regular priority, all enemies. 5 PP.
-**Spite:** Weak Void attack. Regular priority, single target. 3 PP.
+**Spite:** Weak Void attack. Regular priority, single target. 3 PP.  
+
+
 
 # Actual Grr Grr
 A bipedal koala with leafy adornments. Uses her leafy claws and her... feminine wiles? To get the upper hand in combat.
