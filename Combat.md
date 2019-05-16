@@ -6,9 +6,9 @@ Combat is one of the three main mechanical components of the game. It involves p
 ![](https://i.gyazo.com/c3b54bca8fcfa4e7a66e24e9411eef71.png)
 
 
-# Combat Rules
+# Mechanics
 
-##Typing Advantages and Disadvantages
+## Typing Advantages and Disadvantages
 ![](https://i.gyazo.com/fc8fc526c5d36751d25fa16808f110b3.png)
 
 ## Calculations and Rules
