@@ -49,7 +49,7 @@ Every character has an affinity. Whenever they cast a spell, the spell does elem
 ## Calculations and Rules
 Damage:
 * Physical attacks: HP lost = 5 + STR - DEF _Modifiers 
-* Magical attacks: HP lost = 5 + MAG - RES _Modifiers
+* Magical attacks: HP lost = 12 + MAG - RES _Modifiers
 * Healing: HP gained = 15 + MAG _Modifiers
 * _ represents a blank function - ie. depending on the modifier it could be add, subtract, multiply or divide
 
