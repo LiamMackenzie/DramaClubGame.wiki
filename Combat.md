@@ -47,13 +47,13 @@ Every character has an affinity. Whenever they cast a spell, the spell does elem
 **(Calculations TBD)**
 
 ## Calculations and Rules
-Damage:
+**Damage:**
 * Physical attacks: HP lost = 3 + STR - DEF _Modifiers 
 * Magical attacks: HP lost = 7 + MAG - RES _Modifiers
 * Healing: HP gained = 15 + MAG _Modifiers
 * _ represents a blank function - ie. depending on the modifier it could be add, subtract, multiply or divide
 
-Turn order: 
+**Turn order:** 
 * Base Speed * Action Priority
 * Base Speed: sits around 3-10
 * Action Priority: ranges, numbers randomly picked
@@ -63,7 +63,7 @@ Turn order:
   * Low: 20-25
   * Last: 0
 
-Multihits:
+**Multihits:**
 * Some moves will have a multihit effect - the first hit will do full damage, but every hit from that point on do reduced damage (0.25 times damage). Attacks with three multihits allow for a potential 1.5* damage, and moves that involve more hits can do up to 3.25* damage.
 
 # Character Skills
