@@ -29,7 +29,7 @@ Speed affects the turn order in combat, as well as a character's evasion rate. T
 Skill affects a character's accuracy and critical hit ratio. The higher your skill, the less likely you are to miss an attack, and the more likely you are to deal massive damage on a physical attack (or on a spell that is capable of scoring a critical hit).
 
 ### LCK (Luck)
-Luck is an odd stat. The most prominent thing it influences is the rewards reaped from combat (ie. money). It also reduces the chance of being hit by a critical hit, and influences RNG in situations where it applies (ie. damage calculation and turn order determination) by raising the lowest possible number. Characters with low Luck will do damage that fluctuates between high and low, while characters with high Luck will more consistently do more damage - however, it should never influence damage or turn order more effectively than SPD, ATK and MAG should.
+Luck is an odd stat. The most prominent thing it influences is the rewards reaped from combat (ie. money). It also reduces the chance of being hit by a critical hit and influences RNG in situations where it applies (ie. damage calculation and turn order determination) by raising the lowest possible number. Characters with low Luck will do damage that fluctuates between high and low, while characters with high Luck will more consistently do more damage - however, it should never influence damage or turn order more effectively than SPD, ATK and MAG should.
 
 # Player Character Base Stats
 
@@ -54,7 +54,8 @@ Every character has an affinity. Whenever they cast a spell, the spell does elem
 `HP lost = (15/(15+RES))*((x^2)/(Random(7 to (10-(LCK^2/400))))+6)+(Random((3+(LCK/10)) to 15))`
 * Default Healing:   
 `HP gained = (MAG^2)/(Random(25 to (40-(LCK^2/160))))+(Random((10+(LCK/8)) to 15)`
-* Using these formulas, Physical attacks and Magical attacks should scale quite well as STR and MAG increase. As such, skills do not need to scale that much, and instead the utility of those skills should be focused on instead. However, healing does not scale incredibly well, and as such healing skills should become stronger throughout the game. **When creating combat skills, be wary of increasing their power.**
+* Using these formulas, Physical attacks and Magical attacks should scale quite well as STR and MAG increase. As such, skills do not need to scale that much, and instead, the utility of those skills should be focused on. However, healing does not scale incredibly well, and as such healing skills should become stronger throughout the game. **When creating combat skills, be wary of increasing their power.**
+* Keep in mind that stats cap out at 40 and can be increased somewhat simply. If a stat ever reaches 40, HP should be around 400 on average for player characters and can fluctuate from 200 to 400 for generic enemies.
 
 **Turn order:** 
 * Base Speed * Action Priority
