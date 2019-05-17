@@ -48,9 +48,12 @@ Every character has an affinity. Whenever they cast a spell, the spell does elem
 
 ## Calculations and Rules
 **Damage:**
-* Default Physical attacks: `HP lost = (15/(15+DEF))*((x^2)/(Random(8 to (14-(LCK^2/200)))+6)+(Random((-1+(LCK/10) to 5))` 
-* Magical attacks: HP lost = `(15/(15+RES))*((x^2)/(Random(7 to (10-(LCK^2/400))))+6)+(Random((3+(LCK/10)) to 15))`
-* Default Healing: HP gained = `(MAG^2)/(Random(25 to (40-(LCK^2/160))))+(Random((10+(LCK/8)) to 15)`
+* Default Physical attacks:   
+`HP lost = (15/(15+DEF))*((x^2)/(Random(8 to (14-(LCK^2/200)))+6)+(Random((-1+(LCK/10) to 5))` 
+* Magical attacks:   
+`HP lost = (15/(15+RES))*((x^2)/(Random(7 to (10-(LCK^2/400))))+6)+(Random((3+(LCK/10)) to 15))`
+* Default Healing:   
+`HP gained = (MAG^2)/(Random(25 to (40-(LCK^2/160))))+(Random((10+(LCK/8)) to 15)`
 * Using these formulas, Physical attacks and Magical attacks should scale quite well as STR and MAG increase. As such, skills do not need to scale that much, and instead the utility of those skills should be focused on instead. However, healing does not scale incredibly well, and as such healing skills should become stronger throughout the game. **When creating combat skills, be wary of increasing their power.**
 
 **Turn order:** 
