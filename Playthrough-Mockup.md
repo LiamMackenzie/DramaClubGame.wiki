@@ -6,8 +6,6 @@
   * Load Game
   * Settings (Sound settings, controls, scaling?)
 
-New Game:
-
 ## Epilogue [School Life] 
 (Note: this is stretch content. For initial intended content, jump to First Engagement)
 * Kicks off with black screen, when [Dialogue] starts. The dialogue box is interesting but not distracting. Text is typed out quickly, maybe a ticking sound effect for each letter a la Ace Attorney and many other retro games with visual novel aspects.
