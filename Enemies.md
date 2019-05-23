@@ -70,6 +70,8 @@ Void
 
 ### Skills
 **Screech:** Weak (no damage) lowers attack of all players in the party by 15% (Only stacks to 30%). High priority, all enemies 5pp.
+
 **Vortex:** Strong (5 damage) Void attack. Low priority, one enemy, the player affected take 5hp of damage per round 15pp.
+
 **Head bump** Weak (2 damage) Physical attack. Regular priority, recoils and hurts Skuller for 2hp. 0pp.
 
