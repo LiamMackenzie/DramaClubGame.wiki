@@ -79,3 +79,26 @@ Void
 
 **Head bump** Weak (2 damage) Physical attack. Regular priority, recoils and hurts Skuller for 2hp. 0pp.
 
+# Slim-Jim
+![](https://cdn.discordapp.com/attachments/563315429519523840/581069854715412490/SlimJim.PNG)
+
+A Slime that likes to wobble
+### Stats
+HP: 10
+MP: 10
+ATK: 5
+MAG: 5
+DEF: 5
+RES: 5
+SPD: 5
+SKL: 5
+LCK: 5
+
+### Affinity
+Water
+
+### Skills
+**Water Slap** Weak (5 Damage) Water Attack Slaps player with water High priority. 1pp. 
+**Nibble** Weak (2 Damage) Physical Attack. Low priority.
+
+**Head bump** Weak (2 damage) Physical attack. Regular priority for 2hp. 0pp.
