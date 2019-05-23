@@ -33,6 +33,8 @@ A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine
 (Btw feel free to change this, just threw in a BS summary to fill up space)
 
 # Goblin
+![](https://cdn.discordapp.com/attachments/563315429519523840/573154219016585218/Goblin.gif)
+
 The Iconic Goblin, it's cocky nature is true to its heritage.
 ### Stats
 HP: 45
