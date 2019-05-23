@@ -1,8 +1,8 @@
 ## Controls:
-Menu navigation: Mouse.
-Map navigation: WASD.
-Run: Shift.
-Menu: E or Enter.
+Menu navigation: Mouse.  
+Map navigation: WASD.  
+Run: Shift.  
+Menu: E or Enter.  
 * (Note: if we get the chance later, I would like to be able to change the game so that there is no mouse functionality at all and make the game instead rely solely on the arrow keys and Z, X and C keys, replicating a more traditional RPG experience and I guess granting controller functionality. This is by no means an important goal though.)
 
 ## Main Menu:
