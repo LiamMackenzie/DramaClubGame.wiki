@@ -51,3 +51,25 @@ Earth
 ### Skills
 **Stab:** Weak (4* damage) Physical attack. Regular priority, single target.  
 **Fury Slice:** Strong (8* damage) Physical attack. Low priority, one enemy 3 times 2pp.
+
+# Skuller
+A floating skull from the depths of the void, although relatively weak, it may suprise you from time to time.
+### Stats
+HP: 20
+MP: 50
+ATK: 4
+MAG: 12
+DEF: 10
+RES: 5
+SPD: 22
+SKL: 10
+LCK: 5
+
+### Affinity
+Void
+
+### Skills
+**Screech:** Weak (no damage) lowers attack of all players in the party by 15% (Only stacks to 30%). High priority, all enemies 5pp.
+**Vortex:** Strong (5 damage) Void attack. Low priority, one enemy, the player affected take 5hp of damage per round 15pp.
+**Head bump** Weak (2 damage) Physical attack. Regular priority, recoils and hurts Skuller for 2hp. 0pp.
+
