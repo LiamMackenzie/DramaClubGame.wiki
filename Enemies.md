@@ -34,7 +34,7 @@ A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine
 
 # Goblin
 The Iconic Goblin, it's cocky nature is true to its heritage.
-###Stats
+### Stats
 HP: 45
 MP: 5
 ATK: 8
@@ -45,9 +45,9 @@ SPD: 1
 SKL: 1
 LCK: 1
 
-###Affinity
+### Affinity
 Earth
 
-###Skills
+### Skills
 **Stab:** Weak (4* damage) Physical attack. Regular priority, single target.  
 **Fury Slice:** Strong (8* damage) Physical attack. Low priority, one enemy 3 times 2pp.
