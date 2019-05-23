@@ -28,8 +28,8 @@ Void (He doesn't exist 😢)
 
 
 
-# Actual Grr Grr
-A bipedal koala with leafy adornments. Uses her leafy claws and her... feminine wiles? To get the upper hand in combat.
+# Actual GrrGrr
+A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine wiles" To get the upper hand in combat.
 (Btw feel free to change this, just threw in a BS summary to fill up space)
 
 # Goblin
