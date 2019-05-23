@@ -55,6 +55,8 @@ Earth
 **Fury Slice:** Strong (8* damage) Physical attack. Low priority, one enemy 3 times 2pp.
 
 # Skuller
+![](https://cdn.discordapp.com/attachments/563315429519523840/581067055294447616/Skuller.PNG)
+
 A floating skull from the depths of the void, although relatively weak, it may suprise you from time to time.
 ### Stats
 HP: 20
