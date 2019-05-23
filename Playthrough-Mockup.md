@@ -24,7 +24,7 @@ Menu: E or Enter.
 * [Chadrick] and [Dante] are also there. Eventually [Ribbon] is also revealed.
 * A threat is revealed over the radio, Anil and Caroline offer to take advantage of the situation to teach Andre and Amanda about what they do.
 
-## First Engagement [Vigilante Life](https://github.com/LiamMackenzie/DramaClubGame/wiki/Vigilante-Life):
+## First Engagement ([Vigilante Life](https://github.com/LiamMackenzie/DramaClubGame/wiki/Vigilante-Life))
 * Arrive on rooftops, dressed up in costume. Sprites are altered to represent the characters' new looks, over the top, 
 "stylish" and colourful outfits that should represent their "class" while carrying an air of modern fantasy.
 * Brief conversation and option to have tutorial dialogue for first combats switched on. Sub-boss introduced (insane and villainous, not at all relatable or likable)
