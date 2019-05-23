@@ -33,5 +33,21 @@ A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine
 (Btw feel free to change this, just threw in a BS summary to fill up space)
 
 # Goblin
-A little green guy, operating as a lower scout. Likes being relied on, and knives.
-(Btw feel free to change this, just threw in a BS summary to fill up space)
+The Iconic Goblin, it's cocky nature is true to its heritage.
+###Stats
+HP: 45
+MP: 5
+ATK: 8
+MAG: 2
+DEF: 5
+RES: 1
+SPD: 1
+SKL: 1
+LCK: 1
+
+###Affinity
+Earth
+
+###Skills
+**Stab:** Weak (4* damage) Physical attack. Regular priority, single target.  
+**Fury Slice:** Strong (8* damage) Physical attack. Low priority, one enemy 3 times 2pp.
