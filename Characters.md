@@ -1,5 +1,6 @@
 #Students
 The students that attend Chodrum High School.
+
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624146129629741061/Cast_Idle.gif)
 
 
