@@ -13,7 +13,7 @@ The students that attend Chodrum High School.
 ## Caroline
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624146324849164288/caroline_idle.gif)![](https://cdn.discordapp.com/attachments/624135800073748480/624146325843345418/caroline_specialattack.gif)
 
-##Anil
+## Anil
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624146322701680651/anil_idle.gif)
 
 ## Quang
