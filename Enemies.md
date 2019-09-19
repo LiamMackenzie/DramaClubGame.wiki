@@ -13,14 +13,14 @@ ATK: 4
 MAG: 4
 DEF: 3
   
-### Tutorial level: Forest Stage
+## Tutorial level: Forest Stage
 
-# Actual GrrGrr
+### Actual GrrGrr
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624135891048464394/Actual-GrrGrr.gif)![](https://cdn.discordapp.com/attachments/624135800073748480/624136083197919243/Actual-GrrGrr-Attack.gif)
 
 A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine wiles" to get the upper hand in combat. 
 
-# FlapFlap
+### FlapFlap
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624136299225546762/FlapFlap_AnimationVer2.gif)
 
 A wingless magpie that has a passion for safety. It uses its balloons to navigate the skies and hunt down pedestrians not wearing proper protective equipment. 
