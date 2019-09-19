@@ -17,6 +17,7 @@ DEF: 3
 
 # Actual GrrGrr
 ![](https://cdn.discordapp.com/attachments/624135800073748480/624135891048464394/Actual-GrrGrr.gif)![](https://cdn.discordapp.com/attachments/624135800073748480/624136083197919243/Actual-GrrGrr-Attack.gif)
+
 A bipedal koala with leafy adornments. Uses her leafy claws and her... "feminine wiles" to get the upper hand in combat. 
 
 # FlapFlap
