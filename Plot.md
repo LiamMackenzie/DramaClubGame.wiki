@@ -1,1 +1,3 @@
 # Game Plot
+
+### Story
