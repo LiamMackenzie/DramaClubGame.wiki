@@ -1,8 +1,5 @@
 # Game Summary
 
-
-***
-
 ### Platform
 PC (Microsoft Windows 7/8/10 and MacOS X 10.0 and above)
 ### Genre
@@ -14,13 +11,10 @@ One
 ### Project Duration
 14 Weeks
 
-***
-
 # Audience
 
 ### Personas
 
-***
 
 # Game Summary
 
