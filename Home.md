@@ -18,5 +18,10 @@ Welcome to the Drama Club Wiki!\
 ----
 
 ## **Update (Semester Two)**
+### Use These Links
+
+* [Overview]
+* [Plot]
+* [Gameplay]
 
 
