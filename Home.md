@@ -22,7 +22,7 @@ Welcome to the Drama Club Wiki!\
 ## Use These Links
 
 ### [Overview](https://github.com/LiamMackenzie/DramaClubGame/wiki/Overview)
-* [Plot]
+### [Plot](https://github.com/LiamMackenzie/DramaClubGame/wiki/Plot)
 * [Gameplay]
 
 
