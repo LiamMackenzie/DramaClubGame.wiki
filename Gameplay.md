@@ -10,13 +10,13 @@
 ### Gifts
 
 ## Combat
-# Attacking
-# Switching Character
-# Dying
+### Attacking
+### Switching Character
+### Dying
 
 ## Win Conditions
-# Levels
-# Bosses
-# Romance
+### Levels
+### Bosses
+### Romance
 
 
