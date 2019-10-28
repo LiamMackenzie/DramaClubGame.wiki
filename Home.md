@@ -17,10 +17,11 @@ Welcome to the Drama Club Wiki!\
 
 ----
 
-## **Update (Semester Two)**
-### Use These Links
+# **Update (Semester Two)**
 
-* [Overview]
+## Use These Links
+
+### [Overview](https://github.com/LiamMackenzie/DramaClubGame/wiki/Overview)
 * [Plot]
 * [Gameplay]
 
